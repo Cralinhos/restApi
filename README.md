@@ -537,7 +537,7 @@ A API retorna códigos HTTP apropriados:
 
 ### Segurança
 
-**Nota:** Este projeto é para fins educacionais. Em produção, considere usar variáveis de ambiente para credenciais, implementar autenticação/autorização e adicionar testes.
+**Nota:** Este projeto é para fins de estudo. Em produção, considere usar variáveis de ambiente para credenciais, implementar autenticação/autorização e adicionar testes.
 
 ---
 
