@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px;
+  width: 420px;
+  margin-bottom: 20px;
+
+  & button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "Montserrat", Arial, sans-serif;
+  }
+
+  & button:hover {
+    opacity: 0.8;
+  }
+
+  & input {
+    height: 40px;
+    padding: 0px 22px;
+    border: 1px solid #ccc;
+    color: rgb(0, 0, 0, 0.8);
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    font-family: "Montserrat", Arial, sans-serif;
+  }
+}
+
+h2 {
+  color: rgb(0, 0, 0, 0.8);
+  font-size: 22px;
+}
+
+.cardProdutos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+
+  & button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+  }
+
+  & p {
+    color: rgb(0, 0, 0, 0.8);
+  }
+
+  & svg {
+    color: rgb(0, 0, 0, 0.8);
+    transition: 0.2s ease;
+  }
+
+  & svg:hover {
+    color: rgba(255, 1, 1, 0.8);
+  }
+}
